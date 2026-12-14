@@ -2,6 +2,8 @@
 
 **AAAI 2027 · Main Track**
 
+[Project page](https://a3r-project.github.io/) · [Method](https://a3r-project.github.io/#method) · [Interactive results](https://a3r-project.github.io/#results) · [BibTeX](https://a3r-project.github.io/#citation)
+
 Di Li, Jie Feng, Guanbin Li, Junpeng Zhang, Ronghua Shang, Yuhui Zheng, Chenhong Sui, Weisheng Dong, Guangming Shi
 
 ## Overview
@@ -10,4 +12,4 @@ A3R localizes regions in a 3D Gaussian scene that support a language-specified i
 
 ## Availability
 
-This repository currently contains the project overview. Code and supplementary materials have not yet been released here.
+The [project page](https://a3r-project.github.io/) includes visual comparisons and benchmark results. Code and supplementary materials have not yet been released here.
